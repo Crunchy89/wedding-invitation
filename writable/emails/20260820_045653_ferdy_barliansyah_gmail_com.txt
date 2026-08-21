@@ -1,0 +1,14 @@
+To: ferdy.barliansyah@gmail.com
+Subject: Reset kata sandi akun pasangan Vows Anda
+
+Halo ferdy barliansyah,
+
+Kami menerima permintaan untuk mereset kata sandi akun pasangan Vows Anda.
+
+Buka tautan ini untuk memilih kata sandi baru (berlaku 60 menit):
+http://localhost:8080/admin/reset-password/b1a6b2bf71470ea460532aa2539712723e16a69640bc8a01e8069fb872e74934
+
+Jika Anda tidak meminta ini, Anda dapat mengabaikan email ini.
+
+Dengan penuh kasih,
+Vows

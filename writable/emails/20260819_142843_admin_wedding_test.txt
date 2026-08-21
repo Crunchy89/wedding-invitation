@@ -1,0 +1,14 @@
+To: admin@wedding.test
+Subject: Reset your Vows couple password
+
+Hi Wedding Admin,
+
+We received a request to reset your Vows couple password.
+
+Open this link to choose a new password (expires in 60 minutes):
+http://localhost:8080/admin/reset-password/26042d28b1e981bf1896ac120115fd6b4166bb1b40d65ef1e11bbaa338f6dd94
+
+If you did not ask for this, you can ignore this email.
+
+With love,
+Vows

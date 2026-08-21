@@ -1,0 +1,18 @@
+To: buyer1787145511@vows.test
+Subject: Your Vows couple account is ready
+
+Hi Buyer Test,
+
+Thank you for ordering a Vows invitation for Groom & Bride (2026-12-01).
+Your payment for order 69A8CBEFA8 was successful.
+
+Sign in to manage your invitation:
+http://localhost:8080/admin/login
+
+Username (email): buyer1787145511@vows.test
+Password: iGm6eNGWiV
+
+Your account stays active until your wedding date. After that date, login is disabled.
+
+With love,
+Vows

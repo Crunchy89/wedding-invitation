@@ -1,0 +1,18 @@
+To: ferdy.barliansyah@gmail.com
+Subject: Akun pasangan Vows Anda siap digunakan
+
+Halo ferdy barliansyah,
+
+Terima kasih telah memesan undangan Vows untuk Ferdy & Yuan (2026-09-05).
+Pembayaran untuk pesanan E9719E3161 berhasil.
+
+Masuk untuk mengelola undangan Anda:
+http://localhost:8080/admin/login
+
+Nama pengguna (email): ferdy.barliansyah@gmail.com
+Kata sandi: GXJbBSeS2j
+
+Akun Anda tetap aktif hingga tanggal pernikahan. Setelah tanggal tersebut, login dinonaktifkan.
+
+Dengan penuh kasih,
+Vows
